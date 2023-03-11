@@ -1,5 +1,5 @@
 # Welcome to MeetPup!
-![welcome](https://imgur.com/a/0xQxuqg)
+![welcome](https://imgur.com/qs4N5hC)
 *(ReadMe v1.1, updated 3/11/2013)*
 
 ### What is MeetPup?
