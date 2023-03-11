@@ -17,11 +17,10 @@
 - Google Maps 
 
 ## How to get started
-1. From the root, run:
+1. From the root, run install which will install both frontend and backend dependencies.
 
     npm run install
 
-which will install both frontend and backend dependencies.
 2. In the backend, reference .env.example and configure appropriately. As of now,
 there is no validation for .env.
 3. Run the appropriate migrations and seeders in the backend directory:
