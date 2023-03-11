@@ -4,7 +4,7 @@
 
 ### What is MeetPup?
 - A project to emulate [Meetup](https://www.meetup.com/).
-- This is a project built on express backend and react / redux frontend.
+- This is a project built on **express** backend and **react / redux** frontend.
 
 ### Some planned features
 - Group CRUD
