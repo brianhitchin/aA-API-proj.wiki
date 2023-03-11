@@ -32,9 +32,11 @@ there is no validation for .env.
 Eventually, most of the functionalities implemented in MeetUp will be mirrored here as well. This includes creating events, groups, RSVP, etc...
 
 Sign up through the sign-up button on the top right. 
+
 ![step1](https://user-images.githubusercontent.com/63670745/224509441-1a724a44-f437-42c2-9ccf-c2218d597183.png)
 
 One can also access the webpage with full functionality with the demo user under login.
+
 ![step2](https://user-images.githubusercontent.com/63670745/224509446-05e93f25-5775-4156-b2f5-b673ed4bb2db.png)
 
 Enjoy!
