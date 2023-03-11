@@ -1,5 +1,5 @@
 # Welcome to MeetPup!
-<img src="https://imgur.com/a/0xQxuqg" width="300" height="120" alt='welcome'>
+![welcome](https://imgur.com/a/0xQxuqg)
 *(ReadMe v1.1, updated 3/11/2013)*
 
 ### What is MeetPup?
@@ -31,7 +31,7 @@ there is no validation for .env.
 ## How to use MeetPup
 Eventually, most of the functionalities implemented in MeetUp will be mirrored here as well. This includes creating events, groups, RSVP, etc...
 Sign up through the sign-up button on the top right. 
-<img src='https://imgur.com/9ddqY8H' alt='step1'>
+![step1](https://imgur.com/9ddqY8H)
 One can also access the webpage with full functionality with the demo user under login.
-<img src='(https://imgur.com/QY7bHen)' alt='step2'>
+![step2](https://imgur.com/QY7bHen)
 Enjoy!
